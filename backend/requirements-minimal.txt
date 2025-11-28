@@ -1,0 +1,33 @@
+# Minimal requirements for offline installation or when network is limited
+# Install these first, then install the full requirements.txt
+
+# Core web framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+
+# Database
+motor>=3.3.2
+pymongo>=4.6.0
+
+# Data processing (use pre-built wheels)
+# If pandas fails, try: pip install pandas --only-binary :all:
+pandas>=2.0.0
+
+# Validation and settings
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# File upload
+python-multipart>=0.0.6
+
+# File parsing
+pdfplumber>=0.10.3
+openpyxl>=3.1.2
+
+# Utilities
+python-dateutil>=2.8.2
+chardet>=5.2.0
+
+# Security
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
